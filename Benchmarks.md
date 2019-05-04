@@ -24,4 +24,14 @@ Bandwidth times are expressed on a logarithmic base to better appreciate the res
 <img src="https://github.com/gianv9/docker-hpc-cluster/blob/master/Diagrams/Benches/One-sided/OSU_Get_Bandwidth.png" 
 />
 
+<img src="https://github.com/gianv9/docker-hpc-cluster/blob/master/Diagrams/Benches/One-sided/OSU_Get_Latency.png" 
+/>
 
+<img src="https://github.com/gianv9/docker-hpc-cluster/blob/master/Diagrams/Benches/One-sided/OSU_Put_Bandwidth.png" 
+/>
+
+<img src="https://github.com/gianv9/docker-hpc-cluster/blob/master/Diagrams/Benches/One-sided/OSU_Put_Bidirectional_Bandwidth.png" 
+/>
+
+<img src="https://github.com/gianv9/docker-hpc-cluster/blob/master/Diagrams/Benches/One-sided/OSU_Put_Latency.png" 
+/>
