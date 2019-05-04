@@ -2,7 +2,3 @@ The following tests and its results were obtained from running a cluster instanc
 
 Only the most significant tests are graphed (those that evaluate the important MPI functions like scatter and broadcast or those on which the results vary greatly from one image to the other in terms of latency).
 Bandwidth times are expressed on a logarithmic base to better appreciate the results.
-
-<img src="Diagrams/Benches/Collective/OSU_Allgather.png"  />
-
-![](Diagrams/Benches/Collective/OSU_Allgather.png)
